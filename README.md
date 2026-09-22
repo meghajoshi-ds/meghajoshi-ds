@@ -10,7 +10,6 @@ Currently looking for Data Analyst / Data Scientist roles across the UK.
 
 ### 🔭 What I'm working on
 - [NHS Waiting Times Analysis & Dashboard](https://github.com/meghajoshi-ds/nhs-waiting-times) — SQL + statistical analysis (Mann-Kendall trend tests, seasonal decomposition) of 5+ years of UK NHS waiting-time data across 237 trusts, deployed as an interactive Plotly Dash app with a decision-support tool
-- [Job Application Tracker](https://github.com/meghajoshi-ds/job-application-tracker) — a tool to manage my own job search pipeline
 - [IV Dashboard](https://github.com/meghajoshi-ds/IV_Dashboard) — Information Visualisation coursework: an interactive multiview dashboard comparing three visualisation system designs
 
 ---
