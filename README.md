@@ -1,36 +1,26 @@
-# Hi, I'm Megha Joshi 👋  
-🎓 MSc Data Science student at the University of Glasgow | 💻 Aspiring Data Scientist  
+# Hi, I'm Megha Joshi 👋
 
-I'm passionate about transforming raw data into meaningful insights and building intelligent solutions that make an impact.  
-Currently, I'm developing strong foundations in Python, Machine Learning, and Data Visualization while working on real-world projects.
+MSc Data Science student at the University of Glasgow, researching NLP, knowledge graphs, and relation extraction under Dr. Jake Lever. I moved into data science from an embedded systems engineering background (STM32, Embedded C), and I hold an IEEE publication on NFTs and digital ownership.
 
----
+Currently looking for Data Analyst / Data Scientist roles across the UK.
 
-### 🌱 What I'm Currently Learning
-- Python for Data Science (NumPy, pandas, matplotlib)
-- Machine Learning (scikit-learn, regression, classification)
-- Data Visualization & SQL
+**Stack:** Python · pandas · scikit-learn · SQL · Jupyter · Plotly Dash · C (embedded)
 
 ---
 
-### 🚀 What I'm Working On
-- Exploratory Data Analysis (Netflix, Titanic, and Kaggle datasets)
-- Machine Learning mini-projects with scikit-learn
-- Building a personal data science portfolio here on GitHub
+### 🔭 What I'm working on
+- [NHS Waiting Times Analysis & Dashboard](https://github.com/meghajoshi-ds/nhs-waiting-times) — SQL + statistical analysis (Mann-Kendall trend tests, seasonal decomposition) of 5+ years of UK NHS waiting-time data across 237 trusts, deployed as an interactive Plotly Dash app with a decision-support tool
+- [Job Application Tracker](https://github.com/meghajoshi-ds/job-application-tracker) — a tool to manage my own job search pipeline
+- [IV Dashboard](https://github.com/meghajoshi-ds/IV_Dashboard) — Information Visualisation coursework: an interactive multiview dashboard comparing three visualisation system designs
 
 ---
 
-### 🎯 2025 Goals
-- Become an industry-ready Data Scientist  
-- Contribute to open-source and collaborative data projects  
-- Gain hands-on experience through internships and real-world problem-solving  
+### 📚 Currently learning
+- Deep learning and information retrieval (MSc coursework)
+- NLP and knowledge graph construction for my dissertation
+- Advanced SQL and dashboarding with Plotly Dash
 
 ---
 
-### 📫 Connect With Me
-- 📧 **Email:** [megha2702joshi@gmail.com](mailto:megha2702joshi@gmail.com)  
-- 💼 **LinkedIn:** [linkedin.com/in/megha-joshi-3895211a9](https://linkedin.com/in/megha-joshi-3895211a9)  
-
----
-
-⭐ *“Learning one dataset at a time.”*
+### 📫 Connect
+📧 megha2702joshi@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/megha-joshi-3895211a9)
